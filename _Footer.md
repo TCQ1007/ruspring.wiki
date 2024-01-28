@@ -1,1 +1,1 @@
-_**RUSPRING**_ -- _RusterSpring_
+> _**RUSPRING**_ -- _For ruster's Spring Framework_
